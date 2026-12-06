@@ -9,13 +9,13 @@ This project focuses on analyzing e-commerce sales data using Microsoft Excel. A
 - Excel Tables
 - PivotTables
 - PivotCharts
-- Excel Formulas
+- Excel Formulas (including GETPIVOTDATA)
 - Slicers and Timeline
 - Interactive Dashboard Design
 - Business Data Analysis
 
 ## Dataset
-- 100 records
+- 100 records (January – September 2025)
 - Order ID
 - Department
 - Region
@@ -33,8 +33,9 @@ The dataset was checked for:
 - Negative quantities
 - Negative unit prices
 - Negative sales values
+- Sales not matching Quantity × Unit Price
 
-No issues were found during these validation checks.
+**One error was found and fixed:** Order 1001 (Laptop) had a Quantity of 30, but its Sales value was ₹90,000 at a Unit Price of ₹45,000. Since ₹90,000 ÷ ₹45,000 = 2, and all other Laptop orders have a quantity between 1 and 3, the Quantity was corrected to 2. All other checks passed.
 
 ## Dashboard Features
 
@@ -42,7 +43,7 @@ The interactive dashboard includes:
 
 - **Total Sales:** ₹40,33,350
 - **Total Orders:** 100
-- **Total Quantity:** 688
+- **Total Quantity:** 660
 - **Average Sales per Order:** ₹40,333.50
 
 ### Visualizations
@@ -60,9 +61,9 @@ The slicer and timeline allow users to filter the dashboard and analyze sales pe
 ## Key Business Insights
 
 1. South region recorded the highest sales of ₹13,92,900.
-2. North region recorded the lowest sales of ₹4,85,400.
-3. January recorded the highest monthly sales of ₹2,84,000.
-4. Laptop was the most frequently ordered product, with 28 orders.
+2. West region recorded the lowest sales of ₹4,85,400.
+3. August recorded the highest monthly sales of ₹5,42,250.
+4. Laptop was the most frequently ordered product, with 28 orders, and generated about 62% of total sales (₹25,08,000).
 5. Sales department recorded the highest number of orders, with 33 orders.
 6. South region had the highest average sales per order.
 7. Laptop had the highest average sales per order among all products.
